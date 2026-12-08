@@ -1,0 +1,37 @@
+﻿top_k,id,question,retrieved_pages,response_time_sec,answer
+2,Q1,What is the attendance policy and maximum allowed absence percentage?,"33, 34",41.01,"According to Passage 1, students are allowed to miss up to 15% of the total number of sessions for a single course without “extenuating circumstances,” and they will fail the course if they miss more than 15% [Page: 33]. 
+
+Passage 2 states that a student who misses 50% or more of a course will fail the course, regardless of having extenuating circumstances [Page: 34]. It also clarifies that being late or leaving a class early will be counted as an absence [Page: 34]."
+2,Q2,What happens if a student misses 50% or more of classes even with extenuating circumstances?,33,25.92,"If students miss more than 15% of the total number of sessions for a single course without “extenuating circumstances”, they will fail the course [luc-shb_p33_c92_ad515e3236]. In case of more than 15% absences, students should submit supporting documentation for all absences, so it can be assessed [luc-shb_p33_c93_c243b7f0e3]."
+2,Q3,How can a student withdraw from a course and what is the first-week deadline?,37,35.03,"According to Passage 1, for course withdrawals after Wednesday of the first week, students must submit a Withdrawal request to the Board of Examiners (BoE), along with documentation demonstrating extenuating circumstances. A statement from a healthcare professional must be provided if the request is made on the basis of physical or mental health reasons. Students should continue attending the course until the withdrawal has been approved.
+
+According to Passage 2, during the first three days of a block, students can request to change courses, although this should be an exception. The first-week deadline for course changes is Wednesday (end of the day) of that first week of the Block."
+2,Q4,What grade is given when a withdrawal is approved versus stopping attendance without approval?,"37, 38",26.63,"According to Passage 1, if the Board of Examiners (BoE) approves a withdrawal request, a “W” (Withdrawal) grade will be entered in uSis, and it will not affect the GPA calculation. 
+
+However, Passage 1 also states that if a student stops attending a course after the Wednesday of the first week without permission from the BoE, the student will receive an “F” (Fail) grade, which will affect the GPA calculation."
+2,Q5,"Can a student appeal a grading decision, and what is the deadline to file an appeal?","13, 34",24.45,"Yes, a student can appeal a grading decision. If students disagree with the decision taken by the instructor and the decision affects their grade for an assessment or the entire course, they could submit a complaint to the Board of Examiners or lodge an appeal to the Examination Appeals Board in Leiden [Passage 1, Page: 34]. The deadline to file an appeal is within 6 weeks after [Passage 2, Page: 13]."
+5,Q1,What is the attendance policy and maximum allowed absence percentage?,"33, 34, 61",58.13,"Here’s the answer to your question, based solely on the provided policy passages:
+
+The attendance policy states that a student who misses 50% or more of a course will fail the course, regardless of having extenuating circumstances. For courses with less than 50% absence, a student can miss up to 15% of the total number of sessions for a single course without failing, provided they have “extenuating circumstances” and submit supporting documentation. Passage 2 (Page 34) details this, stating that being over ten minutes late or leaving a class early without permission will also be counted as an absence. Passage 1 (Page 33) outlines the 15% absence rule and the need to inform instructors and study advisors. Passage 4 (Page 34) provides a table outlining the class meeting requirements and the maximum allowed absences for different course formats."
+5,Q2,What happens if a student misses 50% or more of classes even with extenuating circumstances?,"33, 34",53.26,"A student who misses 50% or more of a course, regardless of having extenuating circumstances, will fail the course. (Passage 3, Page 34) The individual course instructor decides to what extent the absences affect students’ course work and assessment, if a replacement assignment is feasible, or whether it is no longer possible to pass a course. (Passage 4, Page 34)"
+5,Q3,How can a student withdraw from a course and what is the first-week deadline?,"37, 38, 41",74.53,"Here’s how a student can withdraw from a course, according to the provided policy documents:
+
+**Course Withdrawal Process (After the First Week):**
+
+*   A student must submit a Withdrawal request to the Board of Examiners (BoE), along with documentation demonstrating extenuating circumstances (Page 37). Meeting with Study Advisors beforehand is recommended (Page 37). If the request is based on physical or mental health reasons, a statement from a healthcare professional must be provided (Page 37).
+*   The BoE will examine the request and documentation and provide feedback within 10 working days (Page 37).
+
+**Changing Courses During the First Three Days of a Block:**
+
+*   Students can request to change courses during the first three days of a block (Page 37).
+*   The request must be submitted through the online form no later than Wednesday (end of the day) of the first week of the block (Page 37).
+
+**First-Week Deadline:**
+
+*   The deadline for submitting a course change request is Wednesday (end of the day) of the first week of the block (Page 37). After this deadline, the student must go through the formal course withdrawal process with the Board of Examiners (Page 37)."
+5,Q4,What grade is given when a withdrawal is approved versus stopping attendance without approval?,"33, 37, 38",50.97,"Here’s the answer based solely on the provided policy passages:
+
+If the Board of Examiners (BoE) approves a withdrawal request, a W (Withdrawal) grade will be entered in uSis as a final grade for the course, and this will not affect the GPA calculation [Passage 1, Page 38]. 
+
+If a student stops attending a course after the Wednesday of the first week without permission from the Board of Examiners, they will receive the grade F (Fail) recorded for that course, and this result will affect the GPA calculation, unless the course is re-taken [Passage 1, Page 38]."
+5,Q5,"Can a student appeal a grading decision, and what is the deadline to file an appeal?","13, 33, 34, 41",49.68,"Yes, students can appeal a grading decision. If students disagree with the decision taken by the instructor and the decision affects their grade for an assessment or the entire course, they could submit a complaint to the Board of Examiners or lodge an appeal to the Examination Appeals Board in Leiden. [Passage 1, Page: 34] The Examination Appeals Board also hears cases regarding negative binding study advice, grading decisions by individual examiners, and decisions with regard to admission to programmes. You should lodge your appeal within 6 weeks after [Passage 2, Page: 13]."
